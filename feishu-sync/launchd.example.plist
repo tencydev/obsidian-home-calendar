@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Mac 定时同步示例：改好路径与环境变量后，存为
+     ~/Library/LaunchAgents/com.example.feishu-sync.plist
+     再执行 launchctl load ~/Library/LaunchAgents/com.example.feishu-sync.plist -->
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.example.feishu-sync</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/usr/bin/python3</string>
+    <string>/path/to/obsidian-home-calendar/feishu-sync/feishu_sync.py</string>
+  </array>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>FEISHU_APP_ID</key>
+    <string>cli_xxxxxxxxxxxxxxxx</string>
+    <key>FEISHU_APP_SECRET</key>
+    <string>your_app_secret_here</string>
+    <key>FEISHU_APP_TOKEN</key>
+    <string>your_bitable_app_token</string>
+    <key>FEISHU_TABLE_ID</key>
+    <string>tblxxxxxxxxxxxxxx</string>
+    <key>OBSIDIAN_VAULT</key>
+    <string>/path/to/your/obsidian/vault</string>
+  </dict>
+  <key>StartInterval</key>
+  <integer>300</integer>
+  <key>RunAtLoad</key>
+  <true/>
+</dict>
+</plist>

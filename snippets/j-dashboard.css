@@ -1,0 +1,127 @@
+/* J Dashboard 样式 v2 —— 放到 库/.obsidian/snippets/ 后在 设置→外观→CSS 代码片段 启用 */
+.j-dashboard .inline-title { display: none; }
+.j-dashboard .metadata-container { display: none; }
+.j-dashboard .jd-card {
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 16px;
+  padding: 6px 14px 12px;
+  margin: 12px 0;
+}
+.j-dashboard .jd-head {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 10px 2px 8px; cursor: pointer;
+}
+.j-dashboard .jd-head-title { font-weight: 600; font-size: 15px; }
+.j-dashboard .jd-chev { color: var(--text-muted); font-size: 16px; transition: transform .2s; }
+.j-dashboard .jd-capture {
+  border: 1.5px solid #8B7CF6;
+  border-radius: 16px;
+  padding: 12px;
+  margin: 4px 0 10px;
+  background: var(--background-primary);
+}
+.j-dashboard .jd-input {
+  width: 100%; border: none; outline: none; resize: none;
+  background: transparent; color: var(--text-normal);
+  font-size: 16px; font-family: inherit;
+}
+.j-dashboard .jd-capture-bar { display: flex; align-items: center; gap: 8px; margin-top: 6px; }
+.j-dashboard .jd-tool {
+  padding: 6px 12px; border-radius: 999px; font-size: 13px; cursor: pointer;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-secondary); color: var(--text-normal);
+}
+.j-dashboard .jd-tool-on { background: #8B7CF6; color: #fff; border-color: #8B7CF6; }
+.j-dashboard .jd-send {
+  margin-left: auto; width: 38px; height: 38px; border-radius: 50%;
+  border: none; background: #8B7CF6; color: #fff; font-size: 16px; cursor: pointer;
+}
+.j-dashboard .jd-chips { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; margin: 2px 0 6px; }
+.j-dashboard .jd-chip {
+  padding: 9px 4px; border-radius: 12px; font-size: 13px; cursor: pointer;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-secondary); color: var(--text-normal);
+  text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.j-dashboard .jd-chip:active { background: #8B7CF6; color: #fff; }
+.j-dashboard .jd-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.j-dashboard .jd-stat {
+  display: flex; align-items: center; gap: 10px;
+  background: var(--background-primary);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 12px; padding: 11px 12px;
+}
+.j-dashboard .jd-stat-icon {
+  width: 36px; height: 36px; border-radius: 9px; font-size: 17px;
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.j-dashboard .jd-ic-green { background: #D9F2E3; }
+.j-dashboard .jd-ic-blue { background: #DCEBFD; }
+.j-dashboard .jd-ic-purple { background: #E6E0FD; }
+.j-dashboard .jd-ic-orange { background: #FDEBD2; }
+.j-dashboard .jd-stat-text { display: flex; flex-direction: column; }
+.j-dashboard .jd-stat-text b { font-size: 18px; line-height: 1.2; }
+.j-dashboard .jd-stat-text small { color: var(--text-muted); font-size: 12px; }
+.j-dashboard .jd-progress-text { font-size: 14px; margin-bottom: 8px; }
+.j-dashboard .jd-bar-wrap { display: flex; align-items: center; gap: 8px; }
+.j-dashboard .jd-bar { flex: 1; height: 10px; border-radius: 999px; background: var(--background-modifier-border); overflow: hidden; }
+.j-dashboard .jd-bar-fill { height: 100%; background: #8B7CF6; border-radius: 999px; }
+.j-dashboard .jd-bar-pct { font-size: 12px; color: var(--text-muted); }
+.j-dashboard .jd-tasks, .j-dashboard .jd-recent { list-style: none; padding: 0; margin: 0; }
+.j-dashboard .jd-tasks li, .j-dashboard .jd-recent li {
+  padding: 9px 2px; border-bottom: 1px solid var(--background-modifier-border);
+  font-size: 14px;
+}
+.j-dashboard .jd-row { display: flex; align-items: baseline; gap: 8px; }
+.j-dashboard .jd-row a { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 500; }
+.j-dashboard .jd-snip { color: var(--text-muted); font-size: 12.5px; margin-top: 3px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.j-dashboard .jd-tasks li:last-child, .j-dashboard .jd-recent li:last-child { border-bottom: none; }
+.j-dashboard .jd-tagpill {
+  background: #E6E0FD; color: #6D5BD0; font-size: 11px;
+  padding: 2px 8px; border-radius: 999px;
+}
+.theme-dark .j-dashboard .jd-tagpill { background: #3A3358; color: #C4B5FD; }
+.j-dashboard .jd-due, .j-dashboard .jd-time { color: var(--text-muted); font-size: 12px; margin-left: auto; }
+.j-dashboard .jd-empty { color: var(--text-muted); font-size: 13px; padding: 6px 0; }
+.j-dashboard .jd-svg { width: 100%; height: auto; color: var(--text-normal); }
+.j-dashboard .jd-legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12px; color: var(--text-muted); margin-top: 6px; }
+.j-dashboard .jd-recent a, .j-dashboard .jd-proj a { color: var(--text-normal); text-decoration: none; cursor: pointer; }
+.j-dashboard .jd-proj { padding: 7px 2px; border-bottom: 1px solid var(--background-modifier-border); font-size: 14px; }
+.j-dashboard .jd-proj:last-child { border-bottom: none; }
+
+/* 钱包卡片堆叠入口（原配色） */
+.j-dashboard .jd-wallet { display: flex; flex-direction: column; width: 100%; margin: 12px 0 14px; }
+.j-dashboard .jd-pass {
+  position: relative; border-radius: 20px; padding: 16px 18px; height: 208px; box-sizing: border-box; overflow: hidden; cursor: pointer;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.25), 0 -10px 24px rgba(0,0,0,.22);
+  transition: transform .4s cubic-bezier(.32,.72,.24,1), box-shadow .4s cubic-bezier(.32,.72,.24,1), margin-top .4s cubic-bezier(.32,.72,.24,1);
+}
+.j-dashboard .jd-pass + .jd-pass { margin-top: -152px; }
+.j-dashboard .jd-pass-front { box-shadow: inset 0 1px 0 rgba(255,255,255,.25), 0 16px 36px rgba(0,0,0,.28); }
+.j-dashboard .jd-pass:first-child { margin-top: 0 !important; }
+.j-dashboard .jd-pass-top { display: flex; align-items: center; gap: 10px; position: relative; }
+.j-dashboard .jd-pass-logo { width: 34px; height: 34px; border-radius: 9px; border: 1.5px solid rgba(255,255,255,.85); color: #fff; font-size: 17px; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+.j-dashboard .jd-pass-name { font-size: 21px; font-weight: 800; color: #fff; letter-spacing: .3px; }
+.j-dashboard .jd-pass-wm { position: absolute; right: -14px; bottom: -52px; font-size: 190px; font-weight: 800; line-height: 1; color: rgba(255,255,255,.12); pointer-events: none; }
+.j-dashboard .jd-pass-grid { position: relative; display: flex; flex-wrap: wrap; margin-top: 18px; }
+.j-dashboard .jd-pass-field { width: 50%; box-sizing: border-box; padding: 6px 6px 8px 0; }
+.j-dashboard .jd-pass-label { font-size: 10.5px; font-weight: 700; letter-spacing: 1.2px; color: rgba(255,255,255,.6); text-transform: uppercase; }
+.j-dashboard .jd-pass-value { font-size: 17px; font-weight: 700; color: #fff; margin-top: 2px; }
+.j-dashboard .jd-pass-btn { position: absolute; left: 18px; bottom: 16px; background: rgba(255,255,255,.92); color: #111; border-radius: 22px; padding: 9px 20px; font-size: 15px; font-weight: 700; }
+.j-dashboard .jd-pass-btn:active { filter: brightness(.9); }
+
+.j-dashboard .jd-pass-field-btn { cursor: pointer; }
+.j-dashboard .jd-pass-field-btn:active { background: rgba(255,255,255,.10); }
+
+.j-dashboard .jd-links-grid { max-height: 0; opacity: 0; overflow: hidden; transition: max-height .45s cubic-bezier(.32,.72,.24,1), opacity .3s ease; }
+.j-dashboard .jd-links-open .jd-links-grid { max-height: 220px; opacity: 1; }
+.j-dashboard .jd-pass { transition: height .45s cubic-bezier(.32,.72,.24,1); }
+.j-dashboard .jd-links-open { height: 208px; }
+
+.j-dashboard .jd-links-card { height: 96px; }
+.j-dashboard .jd-links-card.jd-links-open { height: 208px; }
+
+.j-dashboard .jd-pass.jd-links-card { height: 96px; margin-top: 0; }
+.j-dashboard .jd-pass.jd-links-card.jd-links-open { height: 208px; }
+.j-dashboard .jd-pass.jd-wechat-card { height: 150px; margin-top: -16px; }
