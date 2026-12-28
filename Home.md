@@ -8,8 +8,9 @@ cssclasses:
 const card = dv.el("div", "", { cls: "jd-capture" });
 const ta = card.createEl("textarea", { cls: "jd-input", attr: { placeholder: "记一笔…", rows: "3" } });
 const bar = card.createEl("div", { cls: "jd-capture-bar" });
-const modes = [["💼 工作", "工作"], ["👤 个人", "个人"], ["✏️ 随手", "随手"]];
-let mode = "工作";
+// 文件夹名与按钮文字一致；改文件夹名时同步改这里，否则会新建一个同名裸文件夹
+const modes = [["💼 工作", "💼 工作"], ["👤 个人", "👤 个人"], ["✏️ 随手", "✏️ 随手"]];
+let mode = "💼 工作";
 const btns = {};
 for (const [label, m] of modes) {
   const b = bar.createEl("button", { text: label, cls: "jd-tool" + (m === mode ? " jd-tool-on" : "") });
@@ -23,7 +24,7 @@ send.onclick = async () => {
   const stamp = window.moment().format("MM-DD");
   const firstLine = text.split("\n")[0].replace(/[#\[\]\/\\:*?"<>|]/g, "").slice(0, 24) || stamp;
   const now = window.moment();
-  const folder = mode === "工作" ? `工作/${now.format("YYYY")}/${now.format("MM")}` : mode;
+  const folder = mode === "💼 工作" ? `💼 工作/${now.format("YYYY")}/${now.format("MM")}` : mode;
   let cur = "";
   for (const p of folder.split("/")) { cur = cur ? `${cur}/${p}` : p; if (!app.vault.getAbstractFileByPath(cur)) await app.vault.createFolder(cur); }
   await app.vault.create(`${folder}/${stamp} ${firstLine}.md`, text + "\n");
